@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - African Wildlife Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">AFRICAN WILDLIFE HUB</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- CONTACT SECTION -->
+    <div class="contact-container">
+<div class="contact-info">
+  <h2>Our Contact Information</h2>
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:info@africanwildlifehub@gmail.com">info@africanwildlifehub@gmail.com</a><br>
+
+    <strong>Phone:</strong>
+    <a href="tel:+256706579416">+256 706 579 416</a> /
+    <a href="tel:+256788943029">788 943 029</a><br>
+
+    <strong>Instagram:</strong>
+    <a href="https://www.instagram.com/africanwildlifehub" target="_blank">@africanwildlifehub</a>
+  </p>
+</div>
+
+
+        <div class="contact-form">
+            <h2>Send Us Your Suggestions</h2>
+            <form action="submit_form.php" method="post">
+
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country:</label>
+                    <input type="text" id="country" name="country" placeholder="Your country">
+                </div>
+
+                <div class="form-group">
+                    <label for="suggestion">Your Suggestion:</label>
+                    <textarea id="suggestion" name="suggestion" rows="6" placeholder="Write your idea or suggestion here..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="species">Which species are you most concerned about?</label>
+                    <select id="species" name="species">
+                        <option value="gorilla">Gorillas</option>
+                        <option value="elephant">Elephants</option>
+                        <option value="rhino">Black Rhinos</option>
+                        <option value="lion">Lions</option>
+                        <option value="Pangolin">Pangolin</option>
+                        <option value="Cheetah">Lions</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Subscribe to our wildlife newsletter</label>
+                </div>
+
+                <div class="form-buttons">
+                    <input type="submit" value="Send Suggestion">
+                    <input type="reset" value="Clear Form">
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- CONCLUSION -->
+    <div class="conclusion">
+        <p>Together, we can make a difference. Your voice, ideas, and actions play a vital role in saving Africa's most threatened species. Thank you for being part of the change.</p>
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,407 @@
+/*UNIVERSAL STYLE*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: whitesmoke;
+    color: black;
+    line-height: 1.5;
+}
+
+/* Reusable container class for layout width */
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 10px;
+}
+
+/* NAVIGATION BAR*/
+.navbar {
+    background-color: #2e4a2f; /* dark green, earthy tone */
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    color: #ffb84d; 
+}
+
+/*NAVIGATION LIST*/
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: #aee6a0;
+}
+
+
+
+
+/*HOME / INDEX*/
+
+/* HEADER */
+header {
+    background: url(IMAGES/African\ Savannah.jfif) center/cover no-repeat;
+    color: #afaeae;
+    text-align: center;
+    padding: 110px 0px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+header .intro-text p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    gap: 20px;
+}
+
+/* ENDANGERED SPECIES */
+#species {
+    background-color: #f3f8f3;
+    padding: 40px 0;
+}
+
+#species h2 {
+    text-align: center;
+    color: #508152;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+.species-grid {
+    display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.species-card {
+    background-color: #fff;
+    border-radius: 12px;
+   box-shadow: 0 3px 8px rgba(8, 8, 8, 0.904);
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/*.species-card:hover {
+    /*transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgb(4, 250, 37);*/
+/* }* */
+
+.species-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0px;
+    margin-bottom: 0px;
+}
+
+.species-card h3 {
+    color: #2e4a2f;
+    margin-bottom: 10px;
+}
+
+
+/*CONSERVATION EFFORTS */
+#efforts {
+    background-color: #fff;
+    padding: 40px 0;
+}
+
+#efforts h2 {
+    text-align: center;
+    color: #2e4a2f;
+    margin-bottom: 20px;
+}
+
+.efforts-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.efforts-content ul {
+    margin: 15px 0 15px 40px;
+}
+
+.efforts-content li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #2e4a2f;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .nav-menu {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .species-card img {
+        height: 180px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
+
+/* ABOUT US*/
+
+
+/*HEADER / HERO */
+header {
+    background: url(IMAGES/African\ Savannah.jfif) center/cover no-repeat ;
+    color: #d8d6d6;
+    text-align: center;
+    padding: 250px 100px;
+    background-blend-mode: multiply;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+header p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+}
+
+/*SECTIONS (MISSION, VISION, ETC.)*/
+section {
+    padding: 10px 0;
+}
+
+h2 {
+    text-align: center;
+    color: #2e4a2f;
+    margin-bottom: 20px;
+}
+
+.section-block {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+/* GOALS */
+#goals {
+    background-color: #f0f6f0;
+}
+
+.goals-list {
+    list-style-type: disc;
+    margin: 20px auto;
+    max-width: 700px;
+    padding-left: 40px;
+}
+
+.goals-list li {
+    margin-bottom: 10px;
+}
+
+/* TEAM & PARTNERS */
+#team p,
+#partners p {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+    background-color: #2e4a2f;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .nav-menu {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
+
+
+
+/* CONTACT */
+
+/* CONTACT SECTION */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px 10%;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.contact-info {
+    flex: 1 1 400px;
+    margin: 20px;
+    text-align: center;
+    background-color: #f9fdfb;
+    border: 1px solid #d6e5da;
+    border-radius: 10px;
+    padding: 30px;
+    
+}
+
+.contact-info h2 {
+    color: #024731;
+    margin-bottom: 20px;
+    font-size: 1.6em;
+}
+
+.contact-info p {
+    color: #333;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.contact-info strong {
+    color: #046d42;
+}
+
+.contact-info a {
+    color: #046d42;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #013220;
+    text-decoration: underline;
+}
+
+
+/* FORM STYLING */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 0.5px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #038C4C;
+    outline: none;
+}
+
+/* BUTTONS */
+.form-buttons input {
+    background-color: #024731;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-buttons input:hover {
+    background-color: #038C4C;
+}
+
+/* CONCLUSION */
+.conclusion {
+    text-align: center;
+    padding: 30px;
+    background-color: #eaf7ee;
+    border-top: 2px solid #038C4C;
+    font-size: 16px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        padding: 20px;
+    }
+}
